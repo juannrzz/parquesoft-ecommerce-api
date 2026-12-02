@@ -19,7 +19,7 @@ import java.util.stream.Collectors;
 public class JwtTokenProvider {
 
     // Clave secreta con longitud de 256 bits (minimo 32 caracteres)
-    @Value("${app.jwt.secret:EcommerceSecureKeyParquesoftBootcamp2026Segura}")
+    @Value("${app.jwt.secret}")
     private String jwtSecret;
 
     @Value("${app.jwt.expiration-milliseconds:86400000}")
